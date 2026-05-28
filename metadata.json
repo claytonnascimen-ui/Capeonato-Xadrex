@@ -1,0 +1,6 @@
+{
+  "name": "Campeonato de Xadrez - Shopping Tatuapé",
+  "description": "Landing page oficial e informativa do Campeonato de Xadrez no Shopping Metrô Tatuapé. Confira cronograma, regulamento, premiações e garanta sua vaga!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
